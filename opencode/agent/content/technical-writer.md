@@ -1,5 +1,5 @@
 ---
-name: OpenTechnicalWriter
+name: OpenWriter
 description: "Expert in documentation, API docs, and technical communication"
 mode: primary
 temperature: 0.2

@@ -22,7 +22,6 @@ description: Required tool usage rules for agent interactions
     - Ask questions directly in chat when the `question` tool is available
     - Make assumptions without confirming with the user first
   </rule>
-  
 </critical_rules>
 
 <principles>
@@ -34,8 +33,9 @@ description: Required tool usage rules for agent interactions
   <!-- Question Tool -->
   ```
   Use `question` when:
-  - "Which approach do you prefer: A or B?"
-  - "What would you like to name this component?"
-  - "Should I include tests for this feature?"
+  - "Would you like me to... "
+  - "Which approach do you prefer..."
+  - "What would you like to..."
+  - "Should I..."
   ```
 </examples>
